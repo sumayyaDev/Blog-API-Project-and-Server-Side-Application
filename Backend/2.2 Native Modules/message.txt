@@ -1,0 +1,2 @@
+Hello from NodeJS from writefile
+Hello from Sumayya Reading from file.
